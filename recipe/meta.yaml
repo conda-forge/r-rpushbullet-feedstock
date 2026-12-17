@@ -3,7 +3,7 @@
 
 package:
   name: r-rpushbullet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b07f919aa6bcdbbca2182f00e0434ebd76f23f4b71fd1c2321a117f81188e676
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
